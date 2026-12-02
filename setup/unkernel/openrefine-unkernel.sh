@@ -19,7 +19,7 @@ fi
 main() {
     echo "Installing OpenJDK..."
     mkdir openjre
-    wget -q https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
+    wget -q -nc https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
     if [ ! -f "OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz" ]; then
         echo "Failed to download OpenJDK."
         exit 1
@@ -40,7 +40,7 @@ main() {
 
     echo "Installing OpenRefine..."
     mkdir openrefine
-    wget -q https://github.com/OpenRefine/OpenRefine/releases/download/3.10.0/openrefine-linux-3.10.0.tar.gz
+    wget -q -nc https://github.com/OpenRefine/OpenRefine/releases/download/3.10.0/openrefine-linux-3.10.0.tar.gz
 
     if [ ! -f "openrefine-linux-3.10.0.tar.gz" ]; then
         echo "Failed to download OpenRefine."
