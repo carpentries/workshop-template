@@ -18,19 +18,20 @@ fi
 
 main() {
     echo "Installing OpenJDK..."
-    mkdir openjre
+    if [ ! -d "openjre" ]; then
+        mkdir openjre
+    fi
     wget -q -nc https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
     if [ ! -f "OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz" ]; then
         echo "Failed to download OpenJDK."
         exit 1
     fi
     tar zxvf -C openjre OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz --strip-components=1
+    rm OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
 
     # set JAVA_HOME environment variable
     export JAVA_HOME="$(pwd)/openjre"
     export PATH="$JAVA_HOME/bin:$PATH"
-
-    rm OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
 
     # verify Java installation
     if ! java -version >/dev/null 2>&1; then
@@ -39,15 +40,15 @@ main() {
     fi
 
     echo "Installing OpenRefine..."
-    mkdir openrefine
+    if [ ! -d "openrefine" ]; then
+        mkdir openrefine
+    fi
     wget -q -nc https://github.com/OpenRefine/OpenRefine/releases/download/3.10.0/openrefine-linux-3.10.0.tar.gz
-
     if [ ! -f "openrefine-linux-3.10.0.tar.gz" ]; then
         echo "Failed to download OpenRefine."
         exit 1
     fi
     tar zxvf -C openrefine openrefine-linux-3.10.0.tar.gz --strip-components=1
-
     rm openrefine-linux-3.10.0.tar.gz
 
     # verify OpenRefine installation
