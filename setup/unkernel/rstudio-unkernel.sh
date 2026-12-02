@@ -17,6 +17,8 @@ if [ "$IS_ROOT" != "1" ]; then
 fi
 
 main() {
+    cd "/home/user"
+
     # install dependencies
     $SUDO apt install -y \
     r-base \

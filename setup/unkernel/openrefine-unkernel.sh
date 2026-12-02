@@ -17,6 +17,8 @@ if [ "$IS_ROOT" != "1" ]; then
 fi
 
 main() {
+    cd "/home/user"
+
     echo "Installing OpenJDK..."
     if [ ! -d "openjre" ]; then
         mkdir openjre
