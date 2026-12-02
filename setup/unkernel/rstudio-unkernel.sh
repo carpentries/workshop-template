@@ -18,6 +18,8 @@ fi
 
 main() {
     set -x
+
+    # install dependencies
     $SUDO apt install -y \
     r-base \
     libatk-bridge2.0-0t64 \
@@ -41,7 +43,17 @@ main() {
         echo "RStudio is not installed. Installing..."
         curl -sO https://dl.dailies.rstudio.com/electron/jammy/arm64/rstudio-2026.12.0-daily-254-arm64.deb
         $SUDO dpkg -i rstudio-2026.12.0-daily-254-arm64.deb
+
+        # if successful, remove the downloaded .deb file
+        if [ $? -eq 0 ]; then
+            rm -f rstudio-2026.12.0-daily-254-arm64.deb
+        fi
     fi
+
+    # clean up apt cache
+    $SUDO apt clean all
+    $SUDO apt-get purge -y
+    $SUDO rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
     echo "RStudio is installed and ready to use!"
     echo "To launch it, type:"
