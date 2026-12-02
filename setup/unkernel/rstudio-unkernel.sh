@@ -17,8 +17,6 @@ if [ "$IS_ROOT" != "1" ]; then
 fi
 
 main() {
-    set -x
-
     # install dependencies
     $SUDO apt install -y \
     r-base \
@@ -59,8 +57,6 @@ main() {
     echo "To launch it, type:"
     echo
     echo "rstudio"
-
-    set +x
 }
 
 main
