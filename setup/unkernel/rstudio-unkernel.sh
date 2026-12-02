@@ -17,6 +17,7 @@ if [ "$IS_ROOT" != "1" ]; then
 fi
 
 main() {
+    set -x
     $SUDO apt install -y \
     r-base \
     libatk-bridge2.0-0t64 \
@@ -35,8 +36,19 @@ main() {
     libgbm1 \
     libasound2t64
 
-    curl -sO https://dl.dailies.rstudio.com/electron/jammy/arm64/rstudio-2026.12.0-daily-254-arm64.deb
-    $SUDO dpkg -i rstudio-2026.12.0-daily-254-arm64.deb
+    # if rstudio is not installed, install it
+    if ! command -v rstudio >/dev/null 2>&1; then
+        echo "RStudio is not installed. Installing..."
+        curl -sO https://dl.dailies.rstudio.com/electron/jammy/arm64/rstudio-2026.12.0-daily-254-arm64.deb
+        $SUDO dpkg -i rstudio-2026.12.0-daily-254-arm64.deb
+    fi
+
+    echo "RStudio is installed and ready to use!"
+    echo "To launch it, type:"
+    echo
+    echo "rstudio"
+
+    set +x
 }
 
 main
