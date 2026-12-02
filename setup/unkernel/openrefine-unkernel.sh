@@ -26,7 +26,7 @@ main() {
         echo "Failed to download OpenJDK."
         exit 1
     fi
-    tar zxvf -C openjre OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz --strip-components=1
+    tar zxvf OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz --strip-components=1 -C openjre
     rm OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
 
     # set JAVA_HOME environment variable
@@ -48,7 +48,7 @@ main() {
         echo "Failed to download OpenRefine."
         exit 1
     fi
-    tar zxvf -C openrefine openrefine-linux-3.10.0.tar.gz --strip-components=1
+    tar zxvf openrefine-linux-3.10.0.tar.gz --strip-components=1 -C openrefine
     rm openrefine-linux-3.10.0.tar.gz
 
     # verify OpenRefine installation
