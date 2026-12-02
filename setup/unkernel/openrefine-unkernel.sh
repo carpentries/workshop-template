@@ -19,6 +19,15 @@ fi
 main() {
     cd "/home/user"
 
+    $SUDO apt install -y xz-utils
+
+    echo "Installing Firefox ESR..."
+    if [ ! -d "firefox" ]; then
+        wget -O firefox-esr.tar.xz "https://download.mozilla.org/?product=firefox-esr-latest-ssl&os=linux64-aarch64&lang=en-GB"
+        tar Jxf firefox-esr.tar.xz
+        rm firefox-esr.tar.xz
+    fi
+
     echo "Installing OpenJDK..."
     if [ ! -d "openjre" ]; then
         mkdir openjre
@@ -28,7 +37,7 @@ main() {
         echo "Failed to download OpenJDK."
         exit 1
     fi
-    tar zxvf OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz --strip-components=1 -C openjre
+    tar zxf OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz --strip-components=1 -C openjre
     rm OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
 
     # set JAVA_HOME environment variable
@@ -50,7 +59,7 @@ main() {
         echo "Failed to download OpenRefine."
         exit 1
     fi
-    tar zxvf openrefine-linux-3.10.0.tar.gz --strip-components=1 -C openrefine
+    tar zxf openrefine-linux-3.10.0.tar.gz --strip-components=1 -C openrefine
     rm openrefine-linux-3.10.0.tar.gz
 
     # verify OpenRefine installation
