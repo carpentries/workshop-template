@@ -21,13 +21,6 @@ main() {
 
     $SUDO apt install -y xz-utils
 
-    echo "Installing Firefox ESR..."
-    if [ ! -d "firefox" ]; then
-        wget -O firefox-esr.tar.xz "https://download.mozilla.org/?product=firefox-esr-latest-ssl&os=linux64-aarch64&lang=en-GB"
-        tar Jxf firefox-esr.tar.xz
-        rm firefox-esr.tar.xz
-    fi
-
     echo "Installing OpenJDK..."
     if [ ! -d "openjre" ]; then
         mkdir openjre
