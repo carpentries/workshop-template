@@ -21,7 +21,7 @@ main() {
 
     # install Miniforge
     if [ ! -d "miniforge" ]; then
-        wget -O -nc Miniforge3-Linux-aarch64.sh "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh"
+        wget -nc -O Miniforge3-Linux-aarch64.sh "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh"
         bash Miniforge3-Linux-aarch64.sh -b -p "/home/user/miniforge"
         rm Miniforge3-Linux-aarch64.sh
     fi
