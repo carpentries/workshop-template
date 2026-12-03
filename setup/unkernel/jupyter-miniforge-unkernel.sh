@@ -21,7 +21,7 @@ main() {
 
     # install Miniforge
     if [ ! -d "miniforge" ]; then
-        wget -O Miniforge3-Linux-aarch64.sh "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh"
+        wget -O -nc Miniforge3-Linux-aarch64.sh "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh"
         bash Miniforge3-Linux-aarch64.sh -b -p "/home/user/miniforge"
         rm Miniforge3-Linux-aarch64.sh
     fi
@@ -33,10 +33,24 @@ main() {
         exit 1
     fi
 
-    ./miniforge/bin/conda init
+    # set JAVA_HOME environment variable
+    export PATH="/home/user/miniforge/bin:$PATH"
+
+    touch /home/user/.condarc
+
+    CONDA_CONFIG="
+repodata_threads: 1
+fetch_threads: 1
+remote_connect_timeout_secs: 30
+remote_max_retries: 5
+remote_read_timeout_secs: 300.0
+"
+    echo "$CONDA_CONFIG" > /home/user/.condarc
+
+    conda init
 
     wget -O carpentries_environment.yml "https://raw.githubusercontent.com/carpentries/workshop-template/refs/heads/gh-pages/data/carpentries_environment.yml"
-    conda env create -f carpentries_environment.yml
+    conda --debug env create -f carpentries_environment.yml
 }
 
 main

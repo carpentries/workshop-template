@@ -41,7 +41,7 @@ main() {
     rm OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz
 
     # set JAVA_HOME environment variable
-    export JAVA_HOME="$(pwd)/openjre"
+    export JAVA_HOME="/home/user/openjre"
     export PATH="$JAVA_HOME/bin:$PATH"
 
     # verify Java installation
