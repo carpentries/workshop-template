@@ -39,7 +39,7 @@ main() {
     touch /home/user/.condarc
 
     CONDA_CONFIG="
-repodata_threads: 1
+repodata_threads: 4
 fetch_threads: 1
 remote_connect_timeout_secs: 30
 remote_max_retries: 5
@@ -50,7 +50,7 @@ remote_read_timeout_secs: 300.0
     conda init
 
     wget -O carpentries_environment.yml "https://raw.githubusercontent.com/carpentries/workshop-template/refs/heads/gh-pages/data/carpentries_environment.yml"
-    conda --debug env create -f carpentries_environment.yml
+    conda env create -f carpentries_environment.yml
 }
 
 main
