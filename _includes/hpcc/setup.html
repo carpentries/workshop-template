@@ -1,3 +1,52 @@
+{% if site.curriculum == "hpcc-onboarding" %}
+{% include install_instructions/shell.html %}
+
+<div id="onboarding-setup">
+  <h3>Instructor Onboarding</h3>
+  <p>
+    Please also follow the
+    <a href="https://hpc-carpentry.github.io/instructor-onboarding/#software-setup">software setup
+    instructions in the HPC Carpentry Instructor Onboarding lesson</a>.
+    You will need a terminal with an SSH client, and a local clone of an HPC Carpentry lesson
+    for the hands-on forking and localisation exercises.
+  </p>
+
+  <h3>GitHub account</h3>
+  <p>
+    You will need a <a href="https://github.com/signup">GitHub account</a>, with Git configured
+    to pull from and push to GitHub (an SSH key or an HTTPS personal access token).
+    If you have not set this up yet, follow
+    <a href="https://carpentries.github.io/sandpaper-docs/#connect-to-github">the &ldquo;Connect to GitHub&rdquo; section of The Carpentries Workbench documentation</a>
+    (or the
+    <a href="https://swcarpentry.github.io/git-novice/07-github">Software Carpentry GitHub lesson</a>).
+    The forking exercise in the onboarding session will require you to push changes to your own GitHub account.
+  </p>
+
+  <h3>The Carpentries Workbench (Sandpaper)</h3>
+  <p>
+    To preview and modify a lesson locally you will need
+    <a href="https://carpentries.github.io/sandpaper-docs/">The Carpentries Workbench</a>
+    (formerly the lesson template), which is built on R. Please follow
+    <a href="https://carpentries.github.io/sandpaper-docs/#installation">its installation instructions</a>
+    before the session. In short, you will need:
+  </p>
+  <ul>
+    <li><a href="https://git-scm.com/">Git</a> (recommended &ge; 2.28)</li>
+    <li><a href="https://cran.rstudio.org/">R</a> (&ge; 4.x)</li>
+    <li><a href="https://pandoc.org/">pandoc</a> (&ge; 3.x; included with RStudio)</li>
+    <li>The lesson-infrastructure R packages from The Carpentries R-Universe:
+      <a href="https://carpentries.github.io/sandpaper/">sandpaper</a>,
+      <a href="https://github.com/carpentries/varnish">varnish</a> and
+      <a href="https://carpentries.github.io/pegboard/">pegboard</a>, e.g.
+      <code>install.packages(c("sandpaper", "varnish", "pegboard"), repos = c("https://carpentries.r-universe.dev/", getOption("repos")))</code>
+    </li>
+  </ul>
+  <p>
+    You can work in the <a href="https://rstudio.com/products/rstudio/download/#download">RStudio IDE</a>
+    (recommended, as it ships with pandoc) or from the command line with the R CLI &mdash; either works for this session.
+  </p>
+</div>
+{% else %}
 {% include install_instructions/shell.html %}
 
 <div id="snakemake-setup">
@@ -6,3 +55,4 @@
     Please find setup instructions in <a href="https://hpc-carpentry.github.io/hpc-workflows/#software-setup">the HPC Workflow Management with Snakemake lesson</a>.
   </p>
 </div>
+{% endif %}

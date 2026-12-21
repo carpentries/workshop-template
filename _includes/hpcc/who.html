@@ -1,8 +1,20 @@
+{% if site.curriculum == "hpcc-onboarding" %}
 <p id="who">
-  The course is for people working in research- and data science-related roles, 
+  This onboarding is for people who have completed
+  <a href="https://carpentries.org/instructor-training/">The Carpentries Instructor Training</a>
+  and want to coordinate and teach HPC Carpentry workshops.
+  You should be comfortable working in a remote, shared computing environment.
+  <strong>
+    You do not need any experience administering a high-performance computing cluster.
+  </strong>
+</p>
+{% else %}
+<p id="who">
+  The course is for people working in research- and data science-related roles,
   who want to learn how to use shared, distributed computing systems to scale up their work.
   <strong>
     You don't need to have any previous knowledge of the tools that
     will be presented at the workshop.
   </strong>
 </p>
+{% endif %}

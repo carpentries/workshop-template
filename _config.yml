@@ -34,6 +34,13 @@ carpentry: "swc"
 # dc-image:         for Data Carpentry Image Processing
 # swc-inflammation: for Software Carpentry based on the inflammation dataset
 # swc-gapminder:    for Software Carpentry based on the Gapminder dataset
+# hpcc-full-scaling:   2-day workshop: Using HPC Systems (day 1)
+#                      + HPC Workflow Management with Snakemake (day 2)
+# hpcc-shell-intro:    2-day workshop: Shell Novice + Using HPC Systems,
+#                      with local additions (e.g. JupyterHub demo,
+#                      how to apply for computing time) on day 2
+# hpcc-workflows-only: single-day workshop: Building HPC Workflows with Snakemake
+# hpcc-onboarding:     2-hour HPC Carpentry Instructor Onboarding
 curriculum: "FIXME"
 
 # If there is both an R and python official version of a curriculum
