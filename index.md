@@ -90,6 +90,19 @@ It looks like you are setting up a website for a Software Carpentry curriculum b
 
 
 {% comment %}
+Check HPCC curriculum
+{% endcomment %}
+
+{% if site.carpentry == "hpcc" %}
+{% unless site.curriculum == "hpcc-full-scaling" or site.curriculum == "hpcc-shell-intro" or site.curriculum == "hpcc-workflows-only" or site.curriculum == "hpcc-onboarding" %}
+<div class="alert alert-warning">
+It looks like you are setting up a website for an HPC Carpentry curriculum but you haven't specified the curriculum type in the <code>_config.yml</code> file (current value in <code>_config.yml</code>: "<strong>{{ site.curriculum }}</strong>", possible values: <code>hpcc-full-scaling</code>, <code>hpcc-shell-intro</code>, <code>hpcc-workflows-only</code>, or <code>hpcc-onboarding</code>). After editing this file, you need to run <code>make serve</code> again to see the changes reflected.
+</div>
+{% endunless %}
+{% endif %}
+
+
+{% comment %}
 EVENTBRITE
 
 This block includes the Eventbrite registration widget if
