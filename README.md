@@ -2,7 +2,7 @@
 
 # The Carpentries Workshop Template
 
-This repository is The Carpentries' ([Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site], [High Performance Computing Carpentry][hpcc-site]) template for creating websites for workshops.
+This repository is The Carpentries' ([Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site], [High-Performance Computing Carpentry][hpcc-site]) template for creating websites for workshops.
 
 1. **Please _do not fork this repository directly on GitHub._** Instead, please use GitHub's
    "template" function following [the instructions below](#creating-a-repository) to copy this
