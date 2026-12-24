@@ -1,6 +1,6 @@
 # Contributing
 
-[Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site] and [High Performance Computing Carpentry][hpcc-site] are open source projects,
+[Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site] and [High-Performance Computing Carpentry][hpcc-site] are open source projects,
 and we welcome contributions of all kinds:
 new lessons,
 fixes to existing material,
@@ -15,7 +15,7 @@ In exchange,
 we will address your issues and/or assess your change proposal as promptly as we can,
 and help you become a member of our community.
 Everyone involved in [Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site] and 
-[High Performance Computing Carpentry][hpcc-site] agrees to abide by our [code of conduct](CONDUCT.md).
+[High-Performance Computing Carpentry][hpcc-site] agrees to abide by our [code of conduct](CONDUCT.md).
 
 ## How to Contribute
 
@@ -57,7 +57,7 @@ and submitting [bug reports][issues]
 about things that don't work, aren't clear, or are missing.
 If you are looking for ideas,
 please see [the list of issues for this repository][issues],
-or the issues for [Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site] and [High Performance Computing Carpentry][hpcc-site] projects.
+or the issues for [Software Carpentry][swc-site], [Data Carpentry][dc-site], [Library Carpentry][lc-site] and [High-Performance Computing Carpentry][hpcc-site] projects.
 
 Comments on issues and reviews of pull requests are just as welcome:
 we are smarter together than we are on our own.

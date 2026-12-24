@@ -4,7 +4,7 @@ title: "Licences"
 ---
 ## Instructional Material
 
-All Software Carpentry, Data Carpentry, Library Carpentry and High Performance Computing Carpentry instructional material is
+All Software Carpentry, Data Carpentry, Library Carpentry and High-Performance Computing Carpentry instructional material is
 made available under the [Creative Commons Attribution
 license][cc-by-human]. The following is a human-readable summary of
 (and not a substitute for) the [full legal text of the CC BY 4.0
@@ -24,7 +24,7 @@ Under the following terms:
 
 * **Attribution**---You must give appropriate credit by:
   - mentioning that your work is derived from work that is
-    Copyright © Software Carpentry, Data Carpentry, Library Carpentry, High Performance Computing Carpentry, or The Carpentries.
+    Copyright © Software Carpentry, Data Carpentry, Library Carpentry, High-Performance Computing Carpentry, or The Carpentries.
   - where practical, linking to the respective lesson program website
     (https://software-carpentry.org/, https://datacarpentry.org, https://librarycarpentry.org, https://hpc-carpentry.org, or
     https://carpentries.org), provide a [link to the license][cc-by-human]
@@ -48,7 +48,7 @@ Notices:
 ## Software
 
 Except where otherwise noted, the example programs and other software
-provided by Software Carpentry, Data Carpentry, Library Carpentry and High Performance Computing Carpentry are made available under the
+provided by Software Carpentry, Data Carpentry, Library Carpentry and High-Performance Computing Carpentry are made available under the
 [OSI][osi]-approved [MIT license][mit-license].
 
 Permission is hereby granted, free of charge, to any person obtaining
